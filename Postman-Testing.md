@@ -91,13 +91,6 @@ To move your collection back into your repo, Simply right click the collection a
 
 It's important to note that the exported filename is named after your Collection name. Be sure to rename it appropriately before committing it.
 
+https://github.com/bcgov/Sustainment-Team/wiki/Postman-Testing
 
 [**Example 1. Hierarchy of Requests**]
-
-
-
-### Exporting Collections
-
-To move your collection back into your repo, Simply right click the collection and hit 'export'. Move it back into your repository, it's as simple as that.
-
-It's important to note that the exported filename is named after your Collection name. Be sure to rename it appropriately before committing it.
