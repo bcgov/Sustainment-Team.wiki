@@ -83,7 +83,14 @@ To do this, Simple click on the `folder` **or** `collection`, then select the `t
 
 [**Example 1. Hierarchy of Requests**]
 
+#### Environment variables used **IN** tests
 
+In Postman you can set/edit/use Environment Variables through your scripts to create dynamically generated information. such an example could include. Creating a well and receiving the new well_tag_number in a response, then searching wells for your new well_tag_number to see that it populated correctly.
+
+Here is some shortcuts for these commands
+
+* Setting: `pm.environment.set("key", value);`
+* Getting: `pm.environment.get("key");`
 
 ### Exporting Collections
 
