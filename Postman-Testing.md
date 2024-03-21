@@ -31,6 +31,8 @@ This will execute all tests in the given collection from the CLI.
 
 > If developing multiple test collections consider leveraging your environment variables through an [.envrc](https://github.com/bcgov/gwells/blob/release/tests/api-tests/.envrc) and calling your scripts by [creating](https://github.com/bcgov/gwells/blob/release/tests/api-tests/local_aquifers.sh) [a](https://github.com/bcgov/gwells/blob/release/tests/api-tests/local_registries.sh) [bash](https://github.com/bcgov/gwells/blob/release/tests/api-tests/local_submissions.sh) [script](https://github.com/bcgov/gwells/blob/release/tests/api-tests/local_wells_search.sh). If you are running multiple test files, consolidate them with a [dedicated bash script](https://github.com/bcgov/gwells/blob/release/tests/api-tests/local_run_all.sh)!
 
+> When creating a Bash script run `chmod 755 filename.sh` So you can run the script.
+
 ### Creating Tests/Collection
 
 1. New collections can be created by selecting `New` in the top left column of your postman application, afterwards select collection
